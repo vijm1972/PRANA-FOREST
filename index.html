@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRANA FOREST | Luxury Eco Retreat, Forest Yoga & Nature Wellness Sanctuary India</title>
+    <meta name="description" content="Reconnect with nature at PRANA FOREST. Premium eco-retreat, forest yoga studio, and holistic wellness sanctuary across Rishikesh, Coorg, Munnar, and Goa. Experience organic farm-to-table dining and mindful digital detox.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pranaforest.in/">
+    <meta property="og:title" content="PRANA FOREST | Premium Eco Retreat & Wellness Sanctuary">
+    <meta property="og:description" content="Immersive luxury eco-resort experience hidden inside India's finest forest sanctuaries. Forest bathing, authentic Hatha yoga, and organic living.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="PRANA FOREST | Premium Eco Retreat & Wellness Sanctuary">
+    <meta property="twitter:description" content="Immersive luxury eco-resort experience hidden inside India's finest forest sanctuaries.">
+    
+    <link rel="canonical" href="https://www.pranaforest.in/">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD Schemas -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Resort",
+      "name": "PRANA FOREST",
+      "image": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=800&q=80",
+      "description": "Premium luxury eco-retreat and forest yoga sanctuary in India.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Coorg",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
+      "telephone": "+919876543210",
+      "priceRange": "₹₹₹₹"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HealthAndBeautyBusiness",
+      "name": "PRANA FOREST Wellness Sanctuary",
+      "description": "Holistic healing, outdoor meditation, forest bathing, and authentic yoga programs."
+    }
+    </script>
+
+    <style>
+        /* CSS RESET & VARIABLES */
+        :root {
+            --bg-clay: #F4F0EA;
+            --primary-pine: #1E3A2F;
+            --secondary-moss: #708D6B;
+            --accent-timber: #7A5C43;
+            --light-sage: #D8E2D0;
+            --text-charcoal: #3A3A3A;
+            --border-light: rgba(30, 58, 47, 0.15);
+            --shadow-soft: rgba(112, 141, 107, 0.15);
+            --font-main: 'Poppins', sans-serif;
+            --max-width: 1600px;
+            --content-width: 1400px;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-clay);
+            color: var(--text-charcoal);
+            overflow-x: hidden;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* UTILITIES */
+        .container {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 140px 0;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 80px 0; }
+        }
+
+        .btn-organic {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary-pine);
+            color: var(--bg-clay);
+            padding: 14px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            border: 1px solid transparent;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .btn-organic:hover {
+            background-color: var(--bg-clay);
+            color: var(--primary-pine);
+            border-color: var(--primary-pine);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px var(--shadow-soft);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-pine);
+            border: 1px solid var(--primary-pine);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-pine);
+            color: var(--bg-clay);
+        }
+
+        h2, h3, h4 {
+            color: var(--primary-pine);
+            font-weight: 600;
+        }
+
+        .section-title-area {
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-title-area h2 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .section-title-area p {
+            color: var(--text-charcoal);
+            opacity: 0.8;
+        }
+
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition-smooth);
+            padding: 24px 0;
+        }
+
+        header.scrolled {
+            background-color: var(--bg-clay);
+            box-shadow: 0 4px 30px rgba(30, 58, 47, 0.05);
+            padding: 14px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary-pine);
+            font-weight: 700;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+        }
+
+        .logo svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--primary-pine);
+        }
+
+        nav {
+            display: flex;
+            gap: 32px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-pine);
+            font-weight: 500;
+            transition: var(--transition-smooth);
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary-moss);
+            transition: var(--transition-smooth);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .menu-toggle svg {
+            width: 28px;
+            height: 28px;
+            stroke: var(--primary-pine);
+        }
+
+        /* MOBILE NAV */
+        @media (max-width: 1024px) {
+            nav, .header-cta {
+                display: none;
+            }
+            .menu-toggle {
+                display: block;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding: 0;
+            overflow: hidden;
+            background-color: #1e3a2f10;
+        }
+
+        .hero-bg-carousel {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transform: scale(1.05);
+            transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(30,58,47,0.4) 0%, rgba(244,240,234,0.1) 60%, rgba(244,240,234,1) 100%);
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            color: var(--primary-pine);
+            line-height: 1.15;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            color: var(--text-charcoal);
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* GREEN BENEFITS SECTION */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+        }
+
+        .benefit-card {
+            background: rgba(216, 226, 208, 0.4);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 40px;
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-6px);
+            background: rgba(216, 226, 208, 0.8);
+            box-shadow: 0 12px 30px var(--shadow-soft);
+        }
+
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--light-sage);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .benefit-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--primary-pine);
+        }
+
+        .benefit-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 14px;
+        }
+
+        .benefit-card p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-bottom: 24px;
+            flex-grow: 1;
+        }
+
+        /* RETREAT EXPERIENCES */
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+        }
+
+        @media (max-width: 480px) {
+            .experience-grid { grid-template-columns: 1fr; }
+        }
+
+        .exp-card {
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            border: 1px solid var(--border-light);
+            transition: var(--transition-smooth);
+        }
+
+        .exp-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px var(--shadow-soft);
+        }
+
+        .exp-img-wrapper {
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .exp-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .exp-card:hover .exp-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .exp-price {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background: var(--bg-clay);
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: 600;
+            color: var(--primary-pine);
+            font-size: 0.9rem;
+        }
+
+        .exp-content {
+            padding: 32px;
+        }
+
+        .exp-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+        }
+
+        .exp-content p {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin-bottom: 24px;
+        }
+
+        /* WHY CHOOSE US */
+        .why-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (max-width: 992px) {
+            .why-container { grid-template-columns: 1fr; }
+        }
+
+        .why-images {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            position: relative;
+        }
+
+        .why-img-1 {
+            grid-column: 1 / 9;
+            grid-row: 1;
+            border-radius: 24px;
+            width: 100%;
+            z-index: 2;
+        }
+
+        .why-img-2 {
+            grid-column: 5 / 13;
+            grid-row: 1;
+            margin-top: 80px;
+            border-radius: 24px;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .why-bullets {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        @media (max-width: 480px) {
+            .why-bullets { grid-template-columns: 1fr; }
+        }
+
+        .why-bullet-card {
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            border-left: 4px solid var(--secondary-moss);
+        }
+
+        .why-bullet-card h4 {
+            margin-bottom: 6px;
+            font-size: 1.1rem;
+        }
+
+        .why-bullet-card p {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        /* ECO GALLERY */
+        .gallery-masonry {
+            columns: 4 300px;
+            column-gap: 24px;
+        }
+
+        .gallery-item {
+            background: white;
+            margin-bottom: 24px;
+            break-inside: avoid;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            border: 1px solid var(--border-light);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.04);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(0deg, rgba(30,58,47,0.8) 0%, rgba(30,58,47,0) 100%);
+            color: white;
+            opacity: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* SUSTAINABILITY INITIATIVES */
+        .sus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+        }
+
+        .sus-card {
+            text-align: center;
+            background: white;
+            padding: 32px 20px;
+            border-radius: 24px;
+            border: 1px solid var(--border-light);
+            transition: var(--transition-smooth);
+        }
+
+        .sus-card:hover {
+            background: var(--light-sage);
+            transform: translateY(-4px);
+        }
+
+        .sus-icon-box {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 16px auto;
+            background: rgba(112, 141, 107, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .sus-icon-box svg {
+            width: 30px;
+            height: 30px;
+            fill: var(--primary-pine);
+        }
+
+        /* TIMELINE SECTION */
+        .timeline-container {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: var(--border-light);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1px;
+        }
+
+        @media (max-width: 768px) {
+            .timeline-container::after {
+                left: 31px;
+            }
+        }
+
+        .timeline-block {
+            padding: 10px 40px;
+            position: relative;
+            background: inherit;
+            width: 50%;
+        }
+
+        .timeline-block-left { left: 0; text-align: right; }
+        .timeline-block-right { left: 50%; }
+
+        @media (max-width: 768px) {
+            .timeline-block {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 24px;
+                text-align: left;
+            }
+            .timeline-block-left { left: 0; }
+            .timeline-block-right { left: 0; }
+        }
+
+        .timeline-dot {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            top: 14px;
+            background: var(--secondary-moss);
+            border-radius: 50%;
+            z-index: 1;
+            border: 4px solid var(--bg-clay);
+        }
+
+        @media (max-width: 768px) {
+            .timeline-dot {
+                left: 21px;
+                right: auto;
+            }
+        }
+
+        .timeline-block-right .timeline-dot {
+            left: -10px;
+        }
+
+        .timeline-card {
+            padding: 24px;
+            background: white;
+            position: relative;
+            border-radius: 16px;
+            border: 1px solid var(--border-light);
+        }
+
+        .timeline-time {
+            font-weight: 700;
+            color: var(--accent-timber);
+            font-size: 0.9rem;
+            margin-bottom: 6px;
+        }
+
+        /* TEACHERS SECTION */
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .teacher-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            text-align: center;
+        }
+
+        .teacher-img-box {
+            height: 350px;
+            overflow: hidden;
+        }
+
+        .teacher-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .teacher-info {
+            padding: 24px;
+        }
+
+        .teacher-role {
+            color: var(--secondary-moss);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        /* TESTIMONIALS */
+        .testimonial-slider {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+        }
+
+        .test-card {
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid var(--border-light);
+            position: relative;
+        }
+
+        .test-card::before {
+            content: "“";
+            font-size: 5rem;
+            position: absolute;
+            top: 10px;
+            left: 24px;
+            color: var(--light-sage);
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .test-text {
+            position: relative;
+            z-index: 2;
+            font-style: italic;
+            margin-bottom: 24px;
+        }
+
+        .test-user {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .test-user-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--light-sage);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: var(--primary-pine);
+        }
+
+        /* JOURNAL SECTION */
+        .journal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+        }
+
+        .journal-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+        }
+
+        .journal-img {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .journal-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .journal-content {
+            padding: 24px;
+        }
+
+        .journal-meta {
+            font-size: 0.8rem;
+            color: var(--accent-timber);
+            margin-bottom: 8px;
+        }
+
+        /* FAQ SECTION */
+        .faq-max {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 16px;
+            border-radius: 16px;
+            border: 1px solid var(--border-light);
+            overflow: hidden;
+        }
+
+        .faq-header {
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+            font-weight: 600;
+            color: var(--primary-pine);
+        }
+
+        .faq-icon {
+            transition: var(--transition-smooth);
+        }
+
+        .faq-item.open .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding: 0 24px;
+        }
+
+        .faq-item.open .faq-body {
+            padding: 0 24px 20px 24px;
+        }
+
+        /* CONTACT FORM SECTION */
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            background: white;
+            border-radius: 32px;
+            padding: 60px;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 20px 50px var(--shadow-soft);
+        }
+
+        @media (max-width: 992px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+                padding: 32px;
+            }
+        }
+
+        .contact-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 480px) {
+            .contact-form-grid { grid-template-columns: 1fr; }
+        }
+
+        .form-group-full {
+            grid-column: span 2;
+        }
+
+        @media (max-width: 480px) {
+            .form-group-full { grid-column: span 1; }
+        }
+
+        .contact-layout label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: var(--primary-pine);
+        }
+
+        .contact-layout input,
+        .contact-layout select,
+        .contact-layout textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            background-color: var(--bg-clay);
+            font-family: var(--font-main);
+            font-size: 0.95rem;
+            color: var(--text-charcoal);
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .contact-layout input:focus,
+        .contact-layout select:focus,
+        .contact-layout textarea:focus {
+            border-color: var(--primary-pine);
+            box-shadow: 0 0 0 3px rgba(30, 58, 47, 0.1);
+        }
+
+        .info-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .info-block h4 {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .info-block p, .info-block a {
+            font-size: 0.95rem;
+            color: var(--text-charcoal);
+            opacity: 0.9;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--primary-pine);
+            color: var(--bg-clay);
+            padding: 80px 0 30px 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 480px) {
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-logo svg {
+            fill: var(--bg-clay);
+            width: 32px;
+            height: 32px;
+        }
+
+        .footer-col h4 {
+            color: var(--light-sage);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            color: var(--bg-clay);
+            opacity: 0.8;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            font-size: 0.9rem;
+        }
+
+        .footer-col ul li a:hover {
+            opacity: 1;
+            padding-left: 4px;
+            color: var(--light-sage);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(244, 240, 234, 0.15);
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        .footer-legal a {
+            color: var(--bg-clay);
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        /* RESPONSIVE MOBILE OVERLAY OVERRIDE FOR EXPERT UI */
+        .mobile-nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-clay);
+            z-index: 2000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            transform: translateY(-100%);
+            transition: transform 0.5s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+
+        .mobile-nav-overlay.open {
+            transform: translateY(0);
+        }
+
+        .mobile-nav-overlay a {
+            font-size: 1.5rem;
+            color: var(--primary-pine);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .close-menu {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .close-menu svg {
+            width: 32px;
+            height: 32px;
+            stroke: var(--primary-pine);
+        }
+
+        /* ANIMATION HOOKS */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MOBILE NAV OVERLAY -->
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <button class="close-menu" onclick="toggleMobileMenu()" aria-label="Close Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <a href="#home" onclick="toggleMobileMenu()">Home</a>
+        <a href="#experiences" onclick="toggleMobileMenu()">Experiences</a>
+        <a href="#retreats" onclick="toggleMobileMenu()">Retreats</a>
+        <a href="#sustainability" onclick="toggleMobileMenu()">Sustainability</a>
+        <a href="#journal" onclick="toggleMobileMenu()">Journal</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Book Now</a>
+    </div>
+
+    <!-- HEADER -->
+    <header id="mainHeader">
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo" aria-label="PRANA FOREST Home">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12,2C11.5,4 10,7 7,9C4,11 2,14 2,18A4,4 0 0,0 6,22C10,22 11.5,19 12,17C12.5,19 14,22 18,22A4,4 0 0,0 22,18C22,14 20,11 17,9C14,7 12.5,4 12,2Z"/>
+                </svg>
+                <span>PRANA FOREST</span>
+            </a>
+            <nav aria-label="Main Navigation">
+                <a href="#home">Home</a>
+                <a href="#experiences">Experiences</a>
+                <a href="#retreats">Retreats</a>
+                <a href="#sustainability">Sustainability</a>
+                <a href="#journal">Journal</a>
+            </nav>
+            <div class="header-cta">
+                <a href="#contact" class="btn-organic">Book Your Retreat</a>
+            </div>
+            <button class="menu-toggle" onclick="toggleMobileMenu()" aria-label="Open Navigation Menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg-carousel">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1920&q=80');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Breathe With The Forest. Live In Harmony.</h1>
+                <p>Reconnect with nature. Reawaken your soul. Experience luxury eco-living inside India's most pristine wellness forest sanctuaries.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-organic">Explore Sanctuary Packages</a>
+                    <a href="#experiences" class="btn-organic btn-secondary">Discover Experiences</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GREEN BENEFITS -->
+    <section id="experiences">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>The Green Benefits</h2>
+                <p>Immerse yourself in nature's natural remedies curated carefully across the standard elements of holistic healing.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card reveal">
+                    <div>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 4l7.5 13h-15L12 6z"/></svg>
+                        </div>
+                        <h3>Forest Bathing (Shinrin-Yoku)</h3>
+                        <p>Inhale natural phytoncides inside therapeutic woodlands to dynamically reduce cortisol layers and reset neurological biological baselines.</p>
+                    </div>
+                    <a href="#contact" class="btn-organic btn-secondary">Book Experience</a>
+                </div>
+                <div class="benefit-card reveal">
+                    <div>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/></svg>
+                        </div>
+                        <h3>Outdoor Hatha Yoga</h3>
+                        <p>Align systemic biological energetic flows atop premium handcrafted elevated teakwood viewing structures surrounded by misty ancient canopies.</p>
+                    </div>
+                    <a href="#contact" class="btn-organic btn-secondary">Book Experience</a>
+                </div>
+                <div class="benefit-card reveal">
+                    <div>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z"/></svg>
+                        </div>
+                        <h3>Organic Farm-to-Table Meals</h3>
+                        <p>Nourish life frameworks using customized Ayurvedic dietary allocations harvested directly from certified estate operational perma-gardens.</p>
+                    </div>
+                    <a href="#contact" class="btn-organic btn-secondary">Book Experience</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RETREAT EXPERIENCES -->
+    <section id="retreats" style="background-color: rgba(216, 226, 208, 0.25);">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>Luxury Retreat Packages</h2>
+                <p>Carefully structured premium stays providing high-end accommodations paired directly with foundational inner wellness paths.</p>
+            </div>
+            <div class="experience-grid">
+                <div class="exp-card reveal">
+                    <div class="exp-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=80" alt="Luxury Forest Cottage Sanctuary">
+                        <span class="exp-price">From ₹24,500 / Night</span>
+                    </div>
+                    <div class="exp-content">
+                        <h3>Weekend Forest Escape</h3>
+                        <p>A classic 3-day premium structural decompression format arranged inside secluded standard timber villas within Coorg or Munnar hillsides.</p>
+                        <a href="#contact" class="btn-organic">Check Availability</a>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80" alt="Sunrise Forest Yoga Sanctuary">
+                        <span class="exp-price">From ₹32,000 / Night</span>
+                    </div>
+                    <div class="exp-content">
+                        <h3>Sunrise Yoga & Meditation Deep Dive</h3>
+                        <p>Advanced standard spiritual alignments incorporating focused breathwork formats across open panoramic decks situated inside scenic Rishikesh locations.</p>
+                        <a href="#contact" class="btn-organic">Check Availability</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE PRANA FOREST -->
+    <section>
+        <div class="container">
+            <div class="why-container">
+                <div class="why-images reveal">
+                    <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=500&q=80" alt="Eco Retreat Overview" class="why-img-1">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=500&q=80" alt="Meditation Session" class="why-img-2">
+                </div>
+                <div class="why-info reveal">
+                    <h2>Why Choose Prana Forest?</h2>
+                    <p>Unlike conventional multi-tier modern high-density hospitality resorts, Prana Forest functions natively as a functional ecosystem explicitly protective of bio-diversity balances.</p>
+                    <div class="why-bullets">
+                        <div class="why-bullet-card">
+                            <h4>Complete Digital Detox</h4>
+                            <p>Allocated cellular boundaries ensuring serene mental stabilization environments.</p>
+                        </div>
+                        <div class="why-bullet-card">
+                            <h4>Immunity Boosting</h4>
+                            <p>Clean element matrices maximizing natural organic health frameworks.</p>
+                        </div>
+                        <div class="why-bullet-card">
+                            <h4>Stress Mitigation</h4>
+                            <p>Calibrated programmatic therapy systems handling high-pressure lifestyles.</p>
+                        </div>
+                        <div class="why-bullet-card">
+                            <h4>Community Support</h4>
+                            <p>Portions of retreat financial operations explicitly support localized tribal sectors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ECO GALLERY -->
+    <section style="background-color: rgba(216, 226, 208, 0.15);">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>Our Sanctuary Gallery</h2>
+                <p>A visual exploration inside our luxury wilderness settings, ecological designs, and serene standard holistic setups.</p>
+            </div>
+            <div class="gallery-masonry">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=400&q=80" alt="Eco Mountain Cottage Layout">
+                    <div class="gallery-overlay"><h4>Mountain View Villas</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=400&h=600&q=80" alt="Forest Meditation Sessions">
+                    <div class="gallery-overlay"><h4>Forest Canopy Yoga</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=400&h=500&q=80" alt="Organic Ayurvedic Meal Assembly">
+                    <div class="gallery-overlay"><h4>Organic Dining Setup</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=400&q=80" alt="Natural Waterways Sanctuary Area">
+                    <div class="gallery-overlay"><h4>Sanctuary Trails</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUSTAINABILITY -->
+    <section id="sustainability">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>Core Sustainability Initiatives</h2>
+                <p>We respect the absolute sanctity of earth architectures. True zero-plastic zones designed through local building heritages.</p>
+            </div>
+            <div class="sus-grid">
+                <div class="sus-card reveal">
+                    <div class="sus-icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"/></svg>
+                    </div>
+                    <h4>100% Solar Energy</h4>
+                    <p>All micro-villas operate cleanly off premium independent smart-grid photovoltaic power arrays.</p>
+                </div>
+                <div class="sus-card reveal">
+                    <div class="sus-icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>
+                    </div>
+                    <h4>Rainwater Gathering</h4>
+                    <p>Sophisticated filtration structures safely capturing standard regional monsoon flows.</p>
+                </div>
+                <div class="sus-card reveal">
+                    <div class="sus-icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                    </div>
+                    <h4>Plastic-Free Zones</h4>
+                    <p>Zero single-use synthetics permitted inside sanctuary dynamic operating footprints.</p>
+                </div>
+                <div class="sus-card reveal">
+                    <div class="sus-icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <h4>Local Preservation</h4>
+                    <p>Employment practices draw exclusively from surrounding municipal geographical communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE SECTION -->
+    <section style="background-color: rgba(216, 226, 208, 0.25);">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>A Representative Day Inside the Sanctuary</h2>
+                <p>Balance individual freedom seamlessly with carefully managed therapeutic standard wellness timings.</p>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-block timeline-block-left reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-time">06:00 AM - 07:30 AM</div>
+                        <h4>Misty Forest Sunrise Yoga</h4>
+                        <p>Pranayama exercises and active muscle waking alignments inside fresh pure air matrices.</p>
+                    </div>
+                </div>
+                <div class="timeline-block timeline-block-right reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-time">08:30 AM - 09:30 AM</div>
+                        <h4>Ayurvedic Whole Organic Breakfast</h4>
+                        <p>Warm seasonal fruits, estate millets, and fresh regional herbal infusions.</p>
+                    </div>
+                </div>
+                <div class="timeline-block timeline-block-left reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-time">11:00 AM - 01:00 PM</div>
+                        <h4>Guided Forest Bathing Pathing</h4>
+                        <p>Mindful forest tracking with local environmental botanists to study endemic flora structures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEACHERS SECTION -->
+    <section>
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>Sanctuary Guides & Instructors</h2>
+                <p>Learn alongside certified long-term dynamic wellness experts rooted profoundly in classic traditions.</p>
+            </div>
+            <div class="teachers-grid">
+                <div class="teacher-card reveal">
+                    <div class="teacher-img-box">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=400&q=80" alt="Acharya Ramesh Prasad">
+                    </div>
+                    <div class="teacher-info">
+                        <div class="teacher-role">Yoga & Meditation Expert</div>
+                        <h3>Acharya Ramesh Prasad</h3>
+                        <p>Over 18 years instructing foundational Hatha and classic therapeutic Vinyasa flows directly across Rishikesh ecosystems.</p>
+                    </div>
+                </div>
+                <div class="teacher-card reveal">
+                    <div class="teacher-img-box">
+                        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=400&q=80" alt="Dr. Ananya Nair">
+                    </div>
+                    <div class="teacher-info">
+                        <div class="teacher-role">Ayurveda Practitioner</div>
+                        <h3>Dr. Ananya Nair</h3>
+                        <p>BAMS specialist specializing directly in bio-cleansing dietary frameworks and metabolic wellness alignments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section style="background-color: rgba(30, 58, 47, 0.03);">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>Real Experiences From Guests</h2>
+                <p>Read authentic reflections left by individuals who reset their frantic lifestyle patterns within our care.</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="test-card reveal">
+                    <p class="test-text">"The absolute structural silence experienced here completely restored my lingering sleep challenges within four nights. The food feels incredibly life-giving."</p>
+                    <div class="test-user">
+                        <div class="test-user-avatar">MK</div>
+                        <div>
+                            <h4>Madhavan K.</h4>
+                            <p style="font-size:0.8rem; opacity:0.7;">Corporate Vice President, Mumbai</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="test-card reveal">
+                    <p class="test-text">"An incredible standard of minimal luxury. To experience pristine ancient canopy views while maintaining beautiful eco-sustainable design integrity is masterful."</p>
+                    <div class="test-user">
+                        <div class="test-user-avatar">SR</div>
+                        <div>
+                            <h4>Sarah R.</h4>
+                            <p style="font-size:0.8rem; opacity:0.7;">Wellness Author, London</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOURNAL SECTION -->
+    <section id="journal">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>The Prana Forest Journal</h2>
+                <p>Read expert scientific and historical essays regarding human biological reconnection with pristine nature foundations.</p>
+            </div>
+            <div class="journal-grid">
+                <div class="journal-card reveal">
+                    <div class="journal-img">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=500&q=80" alt="Forest pathing science">
+                    </div>
+                    <div class="journal-content">
+                        <div class="journal-meta">Mindfulness • 5 Min Read</div>
+                        <h3>The Neurology of Forest Bathing</h3>
+                        <p>Analyzing scientific evidence proving how forest environments fundamentally change systemic nervous indicators.</p>
+                    </div>
+                </div>
+                <div class="journal-card reveal">
+                    <div class="journal-img">
+                        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=500&q=80" alt="Ayurvedic herbs">
+                    </div>
+                    <div class="journal-content">
+                        <div class="journal-meta">Nutrition • 8 Min Read</div>
+                        <h3>Clean Eating: Estate to Soul</h3>
+                        <p>How avoiding complex industrial culinary inputs helps restore micro-biome balances seamlessly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section style="background-color: white;">
+        <div class="container">
+            <div class="section-title-area reveal">
+                <h2>Frequently Answered Questions</h2>
+                <p>Everything you require knowing to properly organize your coming wilderness journey accurately.</p>
+            </div>
+            <div class="faq-max">
+                <div class="faq-item reveal">
+                    <div class="faq-header" onclick="toggleFaq(this)">
+                        <span>Which destinations features the full functional retreat layout?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Our core primary properties are stationed across custom forest footprints within Rishikesh, Coorg, Munnar, and Goa. Additional wild eco-sanctuaries are positioned selectively in Lonavala and Wayanad.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-header" onclick="toggleFaq(this)">
+                        <span>Is cellular connectivity or high speed internet operational on site?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>To support proper digital detox protocols, cellular networks are purposefully weak inside central villa zones. High-speed emergency WiFi connections are accessible exclusively within central reception lounges if required.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM & BOOKING -->
+    <section id="contact" style="background-color: var(--bg-clay);">
+        <div class="container">
+            <div class="contact-layout reveal">
+                <div>
+                    <h2 style="margin-bottom: 12px;">Reserve Your Sanctuary Retreat</h2>
+                    <p style="margin-bottom: 32px; opacity:0.8;">Fill your data below. Our standard guest concierge specialists will connect with you via IST timing to finalize custom arrangements.</p>
+                    
+                    <form class="contact-form-grid" action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for connecting with Prana Forest. Our concierge will contact you within 24 hours.');">
+                        <div>
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" required placeholder="e.g., Rajesh Kumar">
+                        </div>
+                        <div>
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="name@domain.com">
+                        </div>
+                        <div>
+                            <label for="mobile">Mobile Number</label>
+                            <input type="tel" id="mobile" required placeholder="+91 98765 43210">
+                        </div>
+                        <div>
+                            <label for="location">Preferred Destination Location</label>
+                            <select id="location">
+                                <option>Coorg Sanctuary</option>
+                                <option>Rishikesh Woodlands</option>
+                                <option>Munnar Highlands</option>
+                                <option>Goa Eco-Coast</option>
+                            </select>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="message">Your Personal Wellness Intentions</label>
+                            <textarea id="message" rows="4" placeholder="Mention any health targets, dietary requests, or specific stay requests..."></textarea>
+                        </div>
+                        <div class="form-group-full" style="margin-top:10px;">
+                            <button type="submit" class="btn-organic" style="width:100%;">Submit Booking Request</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="info-sidebar">
+                    <div class="info-block">
+                        <h4>Central Booking Office</h4>
+                        <p>Prana Forest Corporate HQ,<br>Bhandup West, Mumbai, MH, India</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>Direct Communications</h4>
+                        <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+                        <p>WhatsApp: <a href="https://wa.me/919876543210" target="_blank">+91 98765 43210</a></p>
+                        <p>Email: <a href="mailto:stay@pranaforest.in">stay@pranaforest.in</a></p>
+                    </div>
+                    <div class="info-block">
+                        <h4>Operational Hours</h4>
+                        <p>09:00 AM to 06:00 PM IST<br>Monday through Saturday</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2C11.5,4 10,7 7,9C4,11 2,14 2,18A4,4 0 0,0 6,22C10,22 11.5,19 12,17C12.5,19 14,22 18,22A4,4 0 0,0 22,18C22,14 20,11 17,9C14,7 12.5,4 12,2Z"/>
+                        </svg>
+                        <span>PRANA FOREST</span>
+                    </div>
+                    <p style="opacity:0.7; font-size:0.9rem; max-width:300px;">Premium eco-retreat systems dedicated completely to nature conservation balances and holistic internal health restoration layouts.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#retreats">Coorg</a></li>
+                        <li><a href="#retreats">Rishikesh</a></li>
+                        <li><a href="#retreats">Munnar</a></li>
+                        <li><a href="#retreats">Goa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Sanctuary</h4>
+                    <ul>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                        <li><a href="#journal">Journal Insights</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow The Journey</h4>
+                    <ul>
+                        <li><a href="#" rel="noopener">Instagram</a></li>
+                        <li><a href="#" rel="noopener">Facebook</a></li>
+                        <li><a href="#" rel="noopener">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 PRANA FOREST Pvt Ltd. All rights preserved across Indian Territories.</div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Framework</a>
+                    <a href="#">Terms of Architecture</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // HEADER SCROLL INTERACTION
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('mainHeader');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // HERO IMAGE CAROUSEL
+        const slides = document.querySelectorAll('.hero-slide');
+        let currentSlide = 0;
+        setInterval(() => {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }, 5000);
+
+        // MOBILE NAVIGATION OVERLAY TOGGLE
+        function toggleMobileMenu() {
+            const overlay = document.getElementById('mobileNav');
+            overlay.classList.toggle('open');
+        }
+
+        // ACCORDION FAQ CONTROLLER
+        function toggleFaq(headerElement) {
+            const item = headerElement.parentElement;
+            const body = item.querySelector('.faq-body');
+            
+            if (item.classList.contains('open')) {
+                item.classList.remove('open');
+                body.style.maxHeight = '0px';
+            } else {
+                // Close other open tabs safely
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('open');
+                    const b = i.querySelector('.faq-body');
+                    if(b) b.style.maxHeight = '0px';
+                });
+                
+                item.classList.add('open');
+                body.style.maxHeight = body.scrollHeight + "px";
+            }
+        }
+
+        // SCROLL REVEAL INTERSECTION OBSERVER
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
